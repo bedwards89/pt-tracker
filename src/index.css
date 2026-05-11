@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode: apply .dark to <html> to activate */
+@custom-variant dark (&:where(.dark, .dark *));
